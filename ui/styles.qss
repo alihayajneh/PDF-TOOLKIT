@@ -1,0 +1,81 @@
+/* Global Settings */
+QWidget {
+    background-color: #1E1E1E;
+    color: #E0E0E0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Sidebar List Widget */
+QListWidget#sidebar {
+    background-color: #252526;
+    border: none;
+    border-right: 1px solid #333333;
+    padding-top: 10px;
+}
+
+QListWidget#sidebar::item {
+    padding: 15px 20px;
+    border-left: 4px solid transparent;
+}
+
+QListWidget#sidebar::item:hover {
+    background-color: #2A2D2E;
+}
+
+QListWidget#sidebar::item:selected {
+    background-color: #37373D;
+    border-left: 4px solid #007ACC;
+    color: #FFFFFF;
+}
+
+/* Main Content Area */
+QStackedWidget {
+    background-color: #1E1E1E;
+}
+
+/* Base Headings */
+QLabel#headerTitle {
+    font-size: 24px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #007ACC;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #0098FF;
+}
+
+QPushButton:pressed {
+    background-color: #005A9E;
+}
+
+QPushButton:disabled {
+    background-color: #555555;
+    color: #888888;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    border: none;
+    background: #1E1E1E;
+    width: 10px;
+    margin: 0px 0px 0px 0px;
+}
+QScrollBar::handle:vertical {
+    background: #424242;
+    min-height: 20px;
+    border-radius: 5px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #4F4F4F;
+}
